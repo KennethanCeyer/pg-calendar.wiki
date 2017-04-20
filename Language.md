@@ -14,6 +14,7 @@ You use multiple calendar that follow a default language.
 ```
 
 ```javascript
+// setting feature is support from `v1.4.14` version.
 $('.calendar').pignoseCalendar('setting', {
     // date format follows moment sheet.
     // Check below link.
