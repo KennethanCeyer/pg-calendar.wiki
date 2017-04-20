@@ -9,8 +9,8 @@ If your language follows below condition,
 You can customize to follow `basic` guideline.
 
 ```plaintext
-1. Your language starts from Sunday.
-2. You use multiple calendar that follow a default language.
+[Condition]
+You use multiple calendar that follow a default language.
 ```
 
 ```javascript
@@ -77,8 +77,8 @@ If your language follows below condition,
 You can customize to follow `quick fix` guideline.
 
 ```plaintext
-1. Your language starts from Sunday.
-2. You use multiple calendar that support multiple languages.
+[Condition]
+You use multiple calendar that support multiple languages.
 ```
 
 ```javascript
@@ -87,6 +87,9 @@ $('.calendar').pignoseCalendar({
     // Check below link.
     // https://momentjs.com/docs/#/parsing/string-format/
     format: 'YYYY-MM-DD',
+    // Starting day of week. (0 is Sunday[default], 6 is Saturday and all day of week is in consecutive order.
+    // In this example, We will start from Saturday.
+    week: 6,
     // Weeks sun ~ sat.
     weeks: [
         'Sun',
