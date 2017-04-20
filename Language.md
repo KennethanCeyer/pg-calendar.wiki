@@ -24,11 +24,45 @@ $('.calendar').pignoseCalendar('setting', {
         // You will set `custom` language.
         'custom': {
             // Weeks sun ~ sat.
-            weeks: ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th'],
+            weeks: [
+                '1st',
+                '2nd',
+                '3rd',
+                '4th',
+                '5th',
+                '6th',
+                '7th'
+            ],
             // Month long names January ~ December
-            monthsLong: ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th', '11th', '12th'],
+            monthsLong: [
+                '1st',
+                '2nd',
+                '3rd',
+                '4th',
+                '5th',
+                '6th',
+                '7th',
+                '8th',
+                '9th',
+                '10th',
+                '11th',
+                '12th'
+            ],
             // Month short names Jan ~ Dec
-            months: ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th', '11th', '12th']
+            months: [
+                '1st',
+                '2nd',
+                '3rd',
+                '4th',
+                '5th',
+                '6th',
+                '7th',
+                '8th',
+                '9th',
+                '10th',
+                '11th',
+                '12th'
+            ]
         }
     }
 });
