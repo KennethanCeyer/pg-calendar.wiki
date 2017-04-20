@@ -1,5 +1,5 @@
 ```plaintext
-You can customize language by giving new `weeks`, `monthLong`, `months`.
+You can customize language by giving new `weeks`, `monthsLong`, `months`.
 ```
 
 ### Basic (Best Practice)
