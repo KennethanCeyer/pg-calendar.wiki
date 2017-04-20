@@ -1,3 +1,2 @@
 - Customization
-
- - [Customize language](Language)
+  - [Customize language](Language)
