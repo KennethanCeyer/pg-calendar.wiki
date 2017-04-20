@@ -15,6 +15,10 @@ You can customize to follow `basic` guideline.
 
 ```javascript
 $('.calendar').pignoseCalendar('setting', {
+    // date format follows moment sheet.
+    // Check below link.
+    // https://momentjs.com/docs/#/parsing/string-format/
+    format: 'YYYY-MM-DD',
     language: 'custom', // Default Language
     languages: {
         // You will set `custom` language.
@@ -45,7 +49,11 @@ You can customize to follow `quick fix` guideline.
 
 ```javascript
 $('.calendar').pignoseCalendar({
+    // date format follows moment sheet.
+    // Check below link.
+    // https://momentjs.com/docs/#/parsing/string-format/
     format: 'YYYY-MM-DD',
+    // Weeks sun ~ sat.
     weeks: [
         'Sun',
         'Mon',
@@ -55,6 +63,7 @@ $('.calendar').pignoseCalendar({
         'Fri',
         'Sat'
     ],
+    // Month long names January ~ December
     monthLong: [
         'January',
         'February',
@@ -69,6 +78,7 @@ $('.calendar').pignoseCalendar({
         'November',
         'December'
     ],
+    // Month short names Jan ~ Dec
     months: [
         'Jan',
         'Feb',
