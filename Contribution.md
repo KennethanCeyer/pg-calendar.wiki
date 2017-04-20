@@ -3,7 +3,21 @@ You can join in contribution!
 We need many supports.
 ```
 
-- I18N
+# Environment
+
+Our library use those environment.
+
+- RequireJS and Almond
+- Grunt
+- Moment
+- jQuery
+
+We must support.
+
+- Browsers (IE9+, Chrome, Firefox, MAC Safari)
+- Webpack bundling.
+
+# I18N
 
   - If PIGNOSE-Calendar doesn't provide your language.
   - Please make new issue at [here](https://github.com/KennethanCeyer/PIGNOSE-Calendar/issues).
