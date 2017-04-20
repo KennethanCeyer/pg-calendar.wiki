@@ -1,1 +1,1 @@
-- [Getting Started](getting_started.md)
+- [Getting Started](Getting-Started)
