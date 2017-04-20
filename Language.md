@@ -98,43 +98,12 @@ $('.calendar').pignoseCalendar({
     week: 6,
     // Weeks sun ~ sat.
     weeks: [
-        'Sun',
-        'Mon',
-        'Tue',
-        'Wed',
-        'Thu',
-        'Fri',
-        'Sat'
     ],
     // Month long names January ~ December
     monthLong: [
-        'January',
-        'February',
-        'March',
-        'April',
-        'May',
-        'Jun',
-        'July',
-        'August',
-        'September',
-        'October',
-        'November',
-        'December'
     ],
     // Month short names Jan ~ Dec
     months: [
-        'Jan',
-        'Feb',
-        'Mar',
-        'Apr',
-        'May',
-        'Jun',
-        'Jul',
-        'Aug',
-        'Sep',
-        'Oct',
-        'Nov',
-        'Dec'
     ]
 });
 ```
