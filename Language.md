@@ -19,6 +19,10 @@ $('.calendar').pignoseCalendar('setting', {
     // Check below link.
     // https://momentjs.com/docs/#/parsing/string-format/
     format: 'YYYY-MM-DD',
+    // Starting day of week. (0 is Sunday[default], 6 is Saturday
+    // and all day of week is in consecutive order.
+    // In this example, We will start from Saturday.
+    week: 6,
     language: 'custom', // Default Language
     languages: {
         // You will set `custom` language.
@@ -87,7 +91,8 @@ $('.calendar').pignoseCalendar({
     // Check below link.
     // https://momentjs.com/docs/#/parsing/string-format/
     format: 'YYYY-MM-DD',
-    // Starting day of week. (0 is Sunday[default], 6 is Saturday and all day of week is in consecutive order.
+    // Starting day of week. (0 is Sunday[default], 6 is Saturday
+    // and all day of week is in consecutive order.
     // In this example, We will start from Saturday.
     week: 6,
     // Weeks sun ~ sat.
