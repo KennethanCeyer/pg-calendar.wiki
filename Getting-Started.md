@@ -1,1 +1,3 @@
-# Getting Started
+- Customization
+
+ - [Customize language](Language)
