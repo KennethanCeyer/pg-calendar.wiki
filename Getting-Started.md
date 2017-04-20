@@ -21,7 +21,7 @@ It will be very simple and easy to install.
 $ npm install pg-calendar
 ```
 
-2. Add snippet on your `head` tag in HTML.### 
+2. Add snippet on your `head` tag in HTML.
 
 ```html
 <link rel="stylesheet" href="node_modules/pg-calendar/dist/css/pignose.calendar.min.css" />
@@ -34,7 +34,7 @@ $ npm install pg-calendar
 
 1. Download zip file from [this link](https://github.com/KennethanCeyer/PIGNOSE-Calendar/archive/master.zip).
 
-2. Add snippet on your `head` tag in HTML.### 
+2. Add snippet on your `head` tag in HTML.
 
 ```html
 <link rel="stylesheet" href="node_modules/pg-calendar/dist/css/pignose.calendar.min.css" />
