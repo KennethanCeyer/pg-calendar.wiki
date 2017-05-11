@@ -136,4 +136,37 @@ This page describes how to customize calendar styles by using css class.
         }
     }
 }
+
+// Modal, Input type calendar classes.
+
+.pignose-calendar-wrapper {
+    // It is a wrapper of modal.
+    &.pignose-calendar-wrapper-active {
+        // When modal is opened.
+    }
+
+    .pignose-calendar-button-group {
+        // When buttons option is true, This element will be appeared.
+
+        .pignose-calendar-button {
+            // Button for modal.
+
+            &.pignose-calendar-button-cancel {
+                // Only cancel button type.
+            }
+
+            &.pignose-calendar-button-apply {
+                // Only apply button type.
+            }
+        }
+    }
+}
+
+.pignose-calendar-wrapper-overlay {
+    // Background overlay for modal.
+
+    &.pignose-calendar-wrapper-overlay-active {
+        // When modal opened, This class trigger animation fade-in of overlay.
+    }
+}
 ```
