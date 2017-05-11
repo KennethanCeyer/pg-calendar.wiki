@@ -3,8 +3,10 @@ This page describes how to customize calendar styles by using css selector.
 ```
 
 ```less
-# This code follows less-like styles.
+// This code follows less-like styles.
 .pignose-calendar {
+    // The wrapper of calendar (root).
+
     &.pignose-calendar-{light | dark} {
     }
 
