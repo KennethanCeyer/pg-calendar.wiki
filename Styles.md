@@ -7,7 +7,7 @@ This page describes how to customize calendar styles by using css class.
 .pignose-calendar {
     // The wrapper of calendar (root).
 
-    &.pignose-calendar-{light | dark} {
+    &.pignose-calendar-{light | dark | blue} {
         // This class describes theme.
     }
 
