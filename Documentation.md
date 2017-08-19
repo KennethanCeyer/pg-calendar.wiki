@@ -116,4 +116,30 @@ $('.calendar').pignoseCalendar({
 });
 ```
 
+## Methods
+
+### set
+### select
+
 ## Options
+
+### lang
+### theme
+### format
+### date
+### week
+### initialized
+### modal
+### buttons
+### toggle
+### reversed
+### multiple
+### pickWeeks
+### selectOver
+### disabledDates
+### disabledWeekdays
+### disabledRanges
+### schedules
+### scheduleOptions
+### minDate
+### maxDate
