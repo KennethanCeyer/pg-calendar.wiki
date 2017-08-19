@@ -180,7 +180,20 @@ $('.calendar').pignoseCalendar('select', 24);
 
 ```javascript
 $('.calendar').pignoseCalendar('settings', {
-    // options.
+    // default language.
+    language: 'en',
+
+    // additional custom languages.
+    languages: {
+        // Check schema of this value at below link.
+        // link: {link}
+    },
+
+    // default first week (0-6), 0 means sunday.
+    week: null,
+
+    // default date format, it follow moment format rule.
+    format: null
 });
 ```
 
@@ -190,6 +203,7 @@ $('.calendar').pignoseCalendar('settings', {
 
 ```javascript
 $('.calendar').pignoseCalendar('configure', {
+    // options.
 });
 ```
 
