@@ -320,11 +320,31 @@ $('.calendar').pignoseCalendar('configure', {
 
 ### lang
 
-**type**: `string`
-**default**: `en`
-**example**: `ko`
+> The language to print on the each of calendars.
+
+- **type**: `string`
+- **default**: `en`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    lang: 'ko'
+});
+```
 
 ### theme
+
+> The theme of calendar.
+
+- **type**: `string`
+- **default**: `light`
+- **allowed**: `light`, `dark`, `blue`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    theme: 'dark'
+});
+```
+
 ### format
 ### date
 ### week
