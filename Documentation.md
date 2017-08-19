@@ -392,8 +392,41 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### initialized
+
+> If this option is `false`, Calendar doesn't display active date at first time.
+
+- **type**: `boolean`
+- **default**: `true`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    initialized: false // Active date (today or `date` option you gave) isn't displayed at first time.
+});
+```
+
 ### modal
+
+> Display calendar to modal popup type.
+
+- **type**: `boolean`
+- **default**: `false`
+- **example**: 
+$('.calendar').pignoseCalendar({
+    modal: true
+});
+
 ### buttons
+
+> Display button at the bottom of modal, It will be worked when modal type is turned on.
+
+- **type**: `boolean`
+- **default**: `false`
+- **condition**: calendar target is `<input>` or `modal` type.
+- **example**: 
+$('.calendar').pignoseCalendar({
+    modal: true
+});
+
 ### toggle
 ### reversed
 ### multiple
