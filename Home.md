@@ -8,6 +8,7 @@ Welcome to the PIGNOSE-Calendar wiki!
 
 - Please start [Advanced](Advanced) section.
 
-### Do you interest to join in contribution?
+### How do i join as a contributor?
 
 - Please start [Contribution](Contribution) section.
+- Please see also [Contribution guide]().
