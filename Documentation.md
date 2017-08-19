@@ -417,21 +417,87 @@ $('.calendar').pignoseCalendar({
 
 ### buttons
 
-> Display button at the bottom of modal, It will be worked when modal type is turned on.
+> Display buttons (OK, Cancel) at the bottom of modal, It will be worked when modal type is turned on.
 
 - **type**: `boolean`
 - **default**: `false`
 - **condition**: calendar target is `<input>` or `modal` type.
 - **example**: 
+```javascript
 $('.calendar').pignoseCalendar({
     modal: true
 });
+```
 
 ### toggle
+
+> If this option is `true`, Calendar date button will be worked toggle-mode.
+
+- **type**: `boolean`
+- **default**: `false`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    toggle: true
+});
+```
+
 ### reversed
+
+> Toggle button's state (active, inactive) will be reversed.
+
+- **type**: `boolean`
+- **default**: `false`
+- **condition**: `toggle` option must be `true`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    reversed: true
+});
+```
+
 ### multiple
+
+> If this option is `true`, You can set the date range.
+
+- **type**: `boolean`
+- **default**: `false`
+- **condition**: `toggle` option must be `false`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    multiple: true
+});
+```
+
 ### pickWeeks
+
+> If this option is `true`, You can select the week by single click.
+
+- **type**: `boolean`
+- **default**: `false`
+- **condition**: `multiple` option must be `true`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    pickWeeks: true
+});
+```
+
 ### selectOver
+
+> If this option is `true`, You can select date range over disable dates.
+
+- **type**: `boolean`
+- **default**: `false`
+- **condition**: `multiple` option must be `true`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    selectOver: true
+});
+```
+
 ### disabledDates
 ### disabledWeekdays
 ### disabledRanges
