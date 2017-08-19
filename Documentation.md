@@ -190,10 +190,10 @@ $('.calendar').pignoseCalendar('settings', {
     },
 
     // default first week (0-6), 0 means sunday.
-    week: null,
+    week: 1,
 
     // default date format, it follow moment format rule.
-    format: null
+    format: 'YYYY-MM-DD'
 });
 ```
 
