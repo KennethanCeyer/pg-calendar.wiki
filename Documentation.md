@@ -54,7 +54,9 @@ $('.calendar').pignoseCalendar({
 ### click
 
 > `click` event has difference when compare with `select`,
+
 > `click` catch only clicking some date button.
+
 > `select` catch date changes event and pass the selected dates.
 
 ```javascript
