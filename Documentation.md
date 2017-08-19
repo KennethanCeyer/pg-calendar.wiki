@@ -570,7 +570,56 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### schedules
+
+> You can register new schedule on calendar.
+
+- **type**: `date-like string`, `moment`
+- **default**: `null`
+- **example**: 
+```javascript
+// date-like string.
+$('.calendar').pignoseCalendar({
+    schedules: [{
+        name: 'holiday',
+        date: '2017-08-08'
+    }, {
+        name: 'meetup',
+        date: '2017-09-16'
+    },
+});
+
+// moment.
+$('.calendar').pignoseCalendar({
+    schedules: [{
+        name: 'holiday',
+        date: moment('2017-08-08')
+    }, {
+        name: 'meetup',
+        date: moment('2017-09-16')
+    },
+});
+```
+
 ### scheduleOptions
+
+> You can give specific schedule information.
+
+- **type**: `PignoseCalendarScheduleOption`
+- **default**: `null`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+{
+    scheduleOptions: {
+        colors: {
+            holiday: '#2fabb7',
+            seminar: '#5c6270',
+            meetup: '#ef8080',
+        }
+    }
+});
+```
+
 ### minDate
 
 > You can set the limit by minimum date.
