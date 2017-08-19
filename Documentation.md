@@ -86,4 +86,15 @@ $('.calendar').pignoseCalendar({
 
 ### apply
 
+> `apply` event only working to modal type datepicker.
+
+> modal type means, When your calendar target element is `<input />` or If you give `modal: true` option, It will be modal type.
+
+```javascript
+$('.calendar').pignoseCalendar({
+    apply: function() {
+    }
+});
+```
+
 ## Options
