@@ -319,6 +319,11 @@ $('.calendar').pignoseCalendar('configure', {
 ## Options
 
 ### lang
+
+**type**: `string`
+**default**: `en`
+**example**: `ko`
+
 ### theme
 ### format
 ### date
