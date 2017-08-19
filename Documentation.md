@@ -543,7 +543,68 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### disabledRanges
+
+> You can set disabled date ranges to `two dimension array` type.
+
+- **type**: `string[][]`, `moment[][]`
+- **default**: `null`
+- **example**: 
+```javascript
+// date-like strings.
+$('.calendar').pignoseCalendar({
+    disabledRanges: [
+        ['2017-08-01', '2017-08-14'], // 2017-08-01 ~ 14
+        ['2017-10-08', '2017-11-01'], // 2017-10-08 ~ 11-01
+        ['2017-12-01', '2017-12-06'], // 2017-12-01 ~ 06
+    ]
+});
+
+// moment array.
+$('.calendar').pignoseCalendar({
+    disabledDates: [
+        [moment('2017-08-01'), moment('2017-08-14')], // 2017-08-01 ~ 14
+        [moment('2017-10-08'), moment('2017-11-01')], // 2017-10-08 ~ 11-01
+        [moment('2017-12-01'), moment('2017-12-06')], // 2017-12-01 ~ 06
+    ]
+});
+```
+
 ### schedules
 ### scheduleOptions
 ### minDate
+
+> You can set the limit by minimum date.
+
+- **type**: `date-like string`, `moment`
+- **default**: `null`
+- **example**: 
+```javascript
+// date-like string.
+$('.calendar').pignoseCalendar({
+    minDate: '2017-06-01'
+});
+
+// moment.
+$('.calendar').pignoseCalendar({
+    minDate: moment('2017-06-01')
+});
+```
+
 ### maxDate
+
+> You can set the limit by maximum date.
+
+- **type**: `date-like string`, `moment`
+- **default**: `null`
+- **example**: 
+```javascript
+// date-like string.
+$('.calendar').pignoseCalendar({
+    maxDate: '2019-02-04'
+});
+
+// moment.
+$('.calendar').pignoseCalendar({
+    maxDate: moment('2019-02-04')
+});
+```
