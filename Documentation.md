@@ -119,6 +119,26 @@ $('.calendar').pignoseCalendar({
 ## Methods
 
 ### init
+
+> Initialize and Create calendar view.
+
+```javascript
+$('.calendar').pignoseCalendar('init', {
+    // options.
+});
+
+Yes it is meaningless :trollface:
+
+Use syntax sugar, It is exactly the same as above feature.
+
+```javascript
+$('.calendar').pignoseCalendar({
+    // options.
+});
+```
+
+```
+
 ### set
 ### select
 ### setting
