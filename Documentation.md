@@ -499,7 +499,49 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### disabledDates
+
+> You can set disabled dates to `array` type.
+
+- **type**: `string[]`, `moment[]`
+- **default**: `null`
+- **example**: 
+```javascript
+// date-like strings.
+$('.calendar').pignoseCalendar({
+    disabledDates: [
+        '2017-08-01',
+        '2017-08-04',
+        '2017-08-12',
+    ]
+});
+
+// moment array.
+$('.calendar').pignoseCalendar({
+    disabledDates: [
+        moment('2017-08-01'),
+        moment('2017-08-04'),
+        moment('2017-08-12'),
+    ]
+});
+```
+
 ### disabledWeekdays
+
+> You can set disabled week days to `array` type.
+
+- **type**: `number`
+- **default**: `null`
+- **example**: 
+```javascript
+// disable Monday, Tuesday.
+$('.calendar').pignoseCalendar({
+    disabledWeekdays: [
+        1, // Monday
+        2, // Tuesday
+    ]
+});
+```
+
 ### disabledRanges
 ### schedules
 ### scheduleOptions
