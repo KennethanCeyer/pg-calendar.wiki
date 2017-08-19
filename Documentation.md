@@ -126,6 +126,7 @@ $('.calendar').pignoseCalendar({
 $('.calendar').pignoseCalendar('init', {
     // options.
 });
+```
 
 Yes it is meaningless :trollface:
 
