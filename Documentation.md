@@ -100,7 +100,7 @@ $('.calendar').pignoseCalendar({
          * @returns void
          */
 
-         // this is clicked button Element.
+         // this is calendar element, It is exactly the same as `context.calendar`.
          var $this = $(this);
 
          // You can get target element in `context` variable, This element is same `$(this)`.
@@ -118,8 +118,11 @@ $('.calendar').pignoseCalendar({
 
 ## Methods
 
+### init
 ### set
 ### select
+### setting
+### configure
 
 ## Options
 
