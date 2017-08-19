@@ -21,6 +21,8 @@ $('.calendar').pignoseCalendar({
 
 ## Events
 
+### init
+
 ### select
 
 > The default event to catch date changes.
@@ -115,6 +117,12 @@ $('.calendar').pignoseCalendar({
     }
 });
 ```
+
+### page
+
+### prev
+
+### next
 
 ## Methods
 
