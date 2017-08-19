@@ -1,4 +1,5 @@
 - [Getting Started](Getting-Started)
+- [Contribution](Contribution)
 - [Advanced](Advanced)
 
   - [Styles](Styles)
