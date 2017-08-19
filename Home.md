@@ -11,4 +11,4 @@ Welcome to the PIGNOSE-Calendar wiki!
 ### How do i join as a contributor?
 
 - Please start [Contribution](Contribution) section.
-- Please see also [Contribution guide]().
+- Please see also [Contribution guide](Advanced).
