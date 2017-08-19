@@ -139,6 +139,17 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### set
+
+> Set a specific date dynamically.
+
+```javascript
+// You can give first parameter to `date-like string` type.
+$('.calendar').pignoseCalendar('set', '2017-09-01');
+
+// Also you can give first parameter to `moment` type.
+$('.calendar').pignoseCalendar('set', moment('2017-09-01'));
+```
+
 ### select
 ### setting
 ### configure
