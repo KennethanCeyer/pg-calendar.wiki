@@ -156,11 +156,42 @@ $('.calendar').pignoseCalendar('set', '2017-09-01');
 
 // Also you can give first parameter to `moment` type.
 $('.calendar').pignoseCalendar('set', moment('2017-09-01'));
+
+// And also you can give first parameter to `number` type.
+// It means set a day of current month.
+$('.calendar').pignoseCalendar('set', 24);
 ```
 
-### select
+### select (deprecated at v1.4.22)
+
+> Set a specific day by using number dynamically.
+> This method is deprecated.
+> Use set method.
+
+```javascript
+// You can give first parameter to `number` type.
+// Below code describes how you set 24 day.
+$('.calendar').pignoseCalendar('select', 24);
+```
+
 ### setting
+
+> Set the global options dynamically.
+
+```javascript
+$('.calendar').pignoseCalendar('settings', {
+    // options.
+});
+```
+
 ### configure
+
+> Set the options dynamically.
+
+```javascript
+$('.calendar').pignoseCalendar('configure', {
+});
+```
 
 ## Options
 
