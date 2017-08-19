@@ -346,8 +346,51 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### format
+
+> The date format string followed moment date format rule.
+
+- **type**: `string`
+- **default**: `YYYY-MM-DD`
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    format: 'MM/DD YYYY'
+});
+```
+
 ### date
+
+> The date to display when calendar is initialized.
+
+- **type**: `string`, `moment`
+- **default**: `{today}`
+- **example**: 
+```javascript
+// date-like string
+$('.calendar').pignoseCalendar({
+    date: '2017-06-12'
+});
+
+// moment
+$('.calendar').pignoseCalendar({
+    date: moment('2017-06-12')
+});
+```
+
 ### week
+
+> First day of week, Start from 0(sunday) to 6(Saturday)
+
+- **type**: `number`
+- **default**: 0
+- **allowed**: 0 ~ 6
+- **example**: 
+```javascript
+$('.calendar').pignoseCalendar({
+    week: 2 //Tuesday
+});
+```
+
 ### initialized
 ### modal
 ### buttons
