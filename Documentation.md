@@ -23,13 +23,35 @@ $('.calendar').pignoseCalendar({
 
 ### init
 
+> This event will be called when plugin is initialized.
+
+```javascript
+$('.calendar').pignoseCalendar({
+    init: function(context) {
+        /**
+         * @params context PignoseCalendarContext
+         * @returns void
+         */
+
+         // This is chaining Element, It is exactly same as the each elements of $('.calendar').
+         var $this = $(this);
+
+         // You can get target element in `context` variable.
+         var $element = context.element;
+
+         // You can also get calendar element, It is calendar view DOM.
+         var $calendar = context.calendar;
+    }
+});
+```
+
 ### select
 
 > The default event to catch date changes.
 
 ```javascript
 $('.calendar').pignoseCalendar({
-    select: function(date, context) { 
+    select: function(date, context) {
         /**
          * @params this Element
          * @params date moment[]
@@ -37,7 +59,7 @@ $('.calendar').pignoseCalendar({
          * @returns void
          */
 
-         // this is selected button Element.
+         // This is selected button Element.
          var $this = $(this);
 
          // You can get target element in `context` variable, This element is same `$(this)`.
@@ -71,7 +93,7 @@ $('.calendar').pignoseCalendar({
          * @returns void
          */
 
-         // this is clicked button Element.
+         // This is clicked button Element.
          var $this = $(this);
 
          // You can access event parameter.
@@ -105,7 +127,7 @@ $('.calendar').pignoseCalendar({
          // this is calendar element, It is exactly the same as `context.calendar`.
          var $this = $(this);
 
-         // You can get target element in `context` variable, This element is same `$(this)`.
+         // You can get target element in `context` variable.
          var $element = context.element;
 
          // You can also get calendar element, It is calendar view DOM.
@@ -120,9 +142,96 @@ $('.calendar').pignoseCalendar({
 
 ### page
 
+> This event will be called when you click arrow button on the top of calendar.
+
+```javascript
+$('.calendar').pignoseCalendar({
+    page: function(info, context) {
+        /**
+         * @params context PignoseCalendarPageInfo
+         * @params context PignoseCalendarContext
+         * @returns void
+         */
+
+         // This is clicked arrow button element.
+         var $this = $(this);
+
+         // `info` parameter gives useful information of current date.
+         var type = info.type; // it will be one of `next`, `prev`, `unkown`.
+         var year = info.year; // current year (number type), ex: 2017
+         var month = info.month; // current month (number type), ex: 6
+         var day = info.day; // current day (number type), ex: 22
+
+         // You can get target element in `context` variable.
+         var $element = context.element;
+
+         // You can also get calendar element, It is calendar view DOM.
+         var $calendar = context.calendar;
+    }
+});
+```
+
 ### prev
 
+> This event will be called when you click previous arrow button on the top of calendar.
+
+```javascript
+$('.calendar').pignoseCalendar({
+    prev: function(info, context) {
+        /**
+         * @params context PignoseCalendarPageInfo
+         * @params context PignoseCalendarContext
+         * @returns void
+         */
+
+         // This is clicked arrow button element.
+         var $this = $(this);
+
+         // `info` parameter gives useful information of current date.
+         var type = info.type; // it will be `prev`.
+         var year = info.year; // current year (number type), ex: 2017
+         var month = info.month; // current month (number type), ex: 6
+         var day = info.day; // current day (number type), ex: 22
+
+         // You can get target element in `context` variable.
+         var $element = context.element;
+
+         // You can also get calendar element, It is calendar view DOM.
+         var $calendar = context.calendar;
+    }
+});
+```
+
 ### next
+
+> This event will be called when you click next arrow button on the top of calendar.
+
+```javascript
+$('.calendar').pignoseCalendar({
+    next: function(info, context) {
+        /**
+         * @params context PignoseCalendarPageInfo
+         * @params context PignoseCalendarContext
+         * @returns void
+         */
+
+         // This is clicked arrow button element.
+         var $this = $(this);
+
+         // `info` parameter gives useful information of current date.
+         var type = info.type; // it will be `next`.
+         var year = info.year; // current year (number type), ex: 2017
+         var month = info.month; // current month (number type), ex: 6
+         var day = info.day; // current day (number type), ex: 22
+
+         // You can get target element in `context` variable.
+         var $element = context.element;
+
+         // You can also get calendar element, It is calendar view DOM.
+         var $calendar = context.calendar;
+    }
+});
+```
 
 ## Methods
 
