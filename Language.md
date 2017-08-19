@@ -152,3 +152,11 @@ $('.calendar').pignoseCalendar({
     ]
 });
 ```
+
+### Join as contributor
+
+You can add your language by editing [i18n settings](https://github.com/KennethanCeyer/pg-calendar/blob/master/src/js/configures/i18n.js), And send as [Pull request](https://github.com/KennethanCeyer/pg-calendar/pulls).
+
+I will merge your language ASAP.
+
+Thank you 😄.
