@@ -186,7 +186,7 @@ $('.calendar').pignoseCalendar('settings', {
     // additional custom languages.
     languages: {
         // Check schema of this value at below link.
-        // link: {link}
+        // link: https://github.com/KennethanCeyer/pg-calendar/wiki/Language#basic-best-practice
     },
 
     // default first week (0-6), 0 means sunday.
