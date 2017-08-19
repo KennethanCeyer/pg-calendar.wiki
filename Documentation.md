@@ -138,8 +138,6 @@ $('.calendar').pignoseCalendar({
 });
 ```
 
-```
-
 ### set
 ### select
 ### setting
