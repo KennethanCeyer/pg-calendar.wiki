@@ -31,6 +31,7 @@ $('.calendar').pignoseCalendar({
         /**
          * @params date moment[]
          * @params context PignoseCalendarContext
+         * @returns void
          */
 
          // You can get target element in `context` variable, This element is same `$(this)`.
@@ -47,6 +48,29 @@ $('.calendar').pignoseCalendar({
 ```
 
 ### click
+$('.calendar').pignoseCalendar({
+    click: function(date, context) { 
+        /**
+         * @params this Element
+         * @params date moment[]
+         * @params context PignoseCalendarContext
+         * @returns void
+         */
+
+         // this is selected button Element.
+         var $this = $(this);
+
+         // You can get target element in `context` variable, This element is same `$(this)`.
+         var $element = context.element;
+
+         // You can also get calendar element, It is calendar view DOM.
+         var $calendar = context.calendar;
+
+         // Selected dates (start date, end date) is passed at first parameter, And this parameters are moment type.
+         // If you unselected date, It will be `null`.
+         console.log(date[0], date[1]);
+    }
+});
 
 ### apply
 
