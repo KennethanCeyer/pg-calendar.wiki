@@ -8,9 +8,9 @@
 $('.calendar').pignoseCalendar();
 ```
 
-### Set initialize date.
+### Set initial date.
 
-> You can set initialize date to giving `date` option.
+> You can set initial date to giving `date` option.
 
 ```javascript
 // This calendar is starting date to '2017-09-01'.
@@ -391,9 +391,10 @@ $('.calendar').pignoseCalendar({
 });
 ```
 
-### initialized
+### initialize
 
 > If this option is `false`, Calendar doesn't display active date at first time.
+> (*Additional: If this option is true, initial date will be set by `date` option, otherwise you can set the default initial date by this option)
 
 - **type**: `boolean`
 - **default**: `true`
