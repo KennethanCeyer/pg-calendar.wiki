@@ -401,7 +401,7 @@ $('.calendar').pignoseCalendar({
 - **example**: 
 ```javascript
 $('.calendar').pignoseCalendar({
-    initialized: false // Active date (today or `date` option you gave) isn't displayed at first time.
+    initialize: false // Active date (today or `date` option you gave) isn't displayed at first time.
 });
 ```
 
