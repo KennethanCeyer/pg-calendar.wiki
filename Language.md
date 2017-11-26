@@ -68,6 +68,7 @@ $('.calendar').pignoseCalendar('setting', {
         '11th',
         '12th'
       ],
+      // Other control words
       controls: {
         ok: 'ok',
         cancel: 'cancel'
